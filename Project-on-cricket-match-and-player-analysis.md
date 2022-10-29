@@ -1,5 +1,3 @@
-
-# Project on cricket match and player analysis
 ![rhflogo2](https://user-images.githubusercontent.com/73962402/198834950-d3295bc6-3e8c-4765-9593-0d9b07ed0e45.png)
 
 
